@@ -44,6 +44,9 @@ Vorige week hadden we niet veel tijd en moesten we alles in 1 dag doen, waardoor
 
 Na het verwerken van alle feedback en bevindingen van week 2, werkt mijn prototype functioneel, hopelijk ook voor Marijn. Net als vorige week heb ik verteld, wat ik hebt gemaakt en liet ik Marijn verder zelf mijn prototype onderzoeken. Marijn had in het begin moeite met ‘activiteiten’ te selecteren, hij wist nou niet of hij met tab of juist klikken moest beginnen, beide opties waren mogelijk. Maar ik begreep al snel dat dit voor verwarring kan gaan zorgen, omdat je dan geneigd ben om met de muis verder te gaan bijvoorbeeld. Helaas kon ik geen ander optie vinden voor tab, vandaar dat ik het erin heb gelaten. Verder was het nog wel lastig om de toetsenbord te bedienen voor drag and drop, omdat je veel handelingen moet uitvoeren. Uiteindelijk is het Marijn zowel met de trackpad en toetsenbord gelukt om ‘activiteiten’ te kunnen drag en droppen in de week agenda.
 
+<img src="https://github.com/Hoa0/human-centered-design-2122/blob/main/docs/img/dng-wk3v2final-a.png" width="500">
+<img src="https://github.com/Hoa0/human-centered-design-2122/blob/main/docs/img/dng-wk3v2final-b.png" width="500">
+
 **Bevindingen**
 
 - eerste instructie stap, niet logisch
