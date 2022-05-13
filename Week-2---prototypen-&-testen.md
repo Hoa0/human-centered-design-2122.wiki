@@ -23,6 +23,17 @@ Deze week wil ik, drag and drop testen met een toetsenbord functie en kijken hoe
 - Marijn is moeilijk verstaanbaar
 - Vraag: Wat voor drag and drop lijst zou je willen? ‘Voor zijn werkagenda’
 
+### Exclusive design
+
+- Study situation (wie is de test persoon, wat kan hij/ zij wel en niet)
+> Marijn heeft een motorische stoornis, hij heeft moeite met bepaalde toetsen, zoals de tab toets. Gebruikt HJKL vaak.
+- Ignore conventions (Begrijpt de gebruiker de app)
+>Voor drag and dropt heb ik 3 lijsten weergegeven waarbij 'blokje' elementen kan verplaatsen.
+- Prioritise identity (Specifiek maken voor de gebruiker, door testen, wat vindt hij/ zij leuk)
+> Bepaalde toetsen aangepast
+- Add nonsense (leuke dingen toevoegen, maak het leuk)
+> niet aan toegekomen
+
 ## Conclusie 
 
 Welke bevindingen zijn uit de test gekomen en welke feedback heb ik gekregen? Marijn heeft veel geduld ook al heb je een ingewikkelde instructie. Hij vindt graag bugs in je prototype en stelt goede vragen waarom je het zo doet en vraagt jouw gedachte hierachter. 
