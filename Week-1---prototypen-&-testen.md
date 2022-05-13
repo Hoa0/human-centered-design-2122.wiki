@@ -30,6 +30,8 @@ voorbeeld codepen key event: *[https://codepen.io/SitePoint/pen/vEzXbj](https://
 
 De test werd online gehouden op ‘whereby’ omdat Marijn niet op locatie kon zijn. Hierdoor is meneer Vasillis naar hem toe gegaan. Om ons prototype te kunnen testen kon iedereen in de chat zijn linkje versturen. Wat al snel opviel is dat Marijn moeite heeft met het aanklikken op de linkjes, gelijk werd er al aangegeven om de volgende keer de linkjes in een excel bestand te zetten of anders ? Helaas is het niet mogelijk om op ‘Whereby’ twee grote schermen te zetten, waardoor het observeren soms moeilijk te zien/ te volgens was. Omdat je op een scherm door èèn heel klein vierkant scherm moet kijken. Maar door vragen te stellen werd alles wat duidelijker. Tijdens het testen heb ik de prototype test van Tim & Mitzy goed geobserveerd, omdat de functionaliteiten van hun overheen kwamen zoals die van mij. Verder heb ik ook goed opgelet bij andere prototype, waardoor ik erachter ben gekomen dat Marijn bepaalde toetsen niet gebruikt.
 
+<img src="https://github.com/Hoa0/human-centered-design-2122/blob/main/docs/img/dng-wk1.png" width="500"> 
+
 ### Over Marijn
 
 Marijn heeft een MacBook laptop waarmee hij alleen gebruik maakt van zijn keyboard en trackpad om te navigeren door de browser. 
