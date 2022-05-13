@@ -23,6 +23,8 @@ Deze week wil ik, drag and drop testen met een toetsenbord functie en kijken hoe
 - Marijn is moeilijk verstaanbaar
 - Vraag: Wat voor drag and drop lijst zou je willen? ‘Voor zijn werkagenda’
 
+<img src="https://github.com/Hoa0/human-centered-design-2122/blob/main/docs/img/dng-wk2.png" width="500">
+
 ### Exclusive design
 
 - Study situation (wie is de test persoon, wat kan hij/ zij wel en niet)
