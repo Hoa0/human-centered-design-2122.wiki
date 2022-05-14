@@ -16,10 +16,11 @@ Bevindingen van week 2 verbeteren
 - minder toetsen optie geven
 - bugs eruit halen
 - prototype functioneel maken
-- styling en vormgeving voor werkagenda (Add nonsense)
+- styling en vormgeving en (Add nonsense)
 
 **Instructie Interface & Add nonsense**
-In het vorige proces, was de instructie interface erg onduidelijk omdat er geen volgorde in zat. Het was meer omschreven van wat je ermee kon. Dit keer heb ik het anders aangepakt en heb ik de stappen voor drag and drop genummerd, zodat Marijn gelijk weet hoe hij moet beginnen. Ook heb ik vormgeving toegepast zodat je de toetsen snel kan vinden. Marijn heeft aangeven dat hij voor de ‘drag and drop’ lijst, voor zijn werk agenda wilt hebben. Door het toevoegen van Nonsense lijkt het prototype meer toegankelijk. 
+In het vorige proces, was de instructie interface erg onduidelijk omdat er geen volgorde in zat. Het was meer omschreven van wat je ermee kon. Dit keer heb ik het anders aangepakt en heb ik de stappen voor drag and drop genummerd, zodat Marijn gelijk weet hoe hij moet beginnen. Ook heb ik vormgeving toegepast zodat je de toetsen snel kan vinden. Marijn wilt voor de drag and drop lijst, een weekagenda planning. Er mist nog Add nonsense.
+ 
 
 **Minder toetsen optie**
 Voorheen had ik de toetsen WER voor omhoog, ASD voor omlaag, spatie voor selecteren, pijltoetsen voor links en rechts en HJKL toetsen voor drop. Dit heb ik gedaan omdat ik twee opties had voor het navigeren in een lijst, eentje door de lijsten en eentje door de elementen ‘bokjes’. Hierdoor had ik de navigeer opties gescheiden gehouden op de toetsenbord, dit was alleen niet heel praktisch voor Marijn. Hij was erg aan het zoeken en het koste hem ook veel moeite. Ook heeft hij aangegeven dat hij HJKL gebruikt voor het navigeren. 
@@ -81,3 +82,4 @@ Het testen ging dit keer iets beter dan de vorige keer, wel had Marijn nog steed
 
 - Toetsenbord optie aanpassen, waardoor het onthouden van de toetsen gemakkelijker gaat.
 - trackpad uitbreiden, zoals selecteren en verplaatsen door alleen de klikken.
+- toevoegen, nonsense
