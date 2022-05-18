@@ -66,3 +66,7 @@ Het prioritiseren van identiteit, normaal gesproken ontwerp je voor een groot do
 Nonsense, hoe kunnen we web design een stap hoger trekken dan alleen functionaliteit en design systemen? het antwoord hierop is eigenlijk om nonsense toe te voegen, elementen waar je jouw creativiteit op los laat en het ontwerp naar een ander niveau trekt. Nonsense hoeft namelijk niet altijd te kloppen of in een hokje te passen. 
 
 - Voor Marijn is dit ook interessant omdat je in een dilemma zit tussen zijn passie voor programmeren dus ook zijn gevoel om het internet accessible te maken maar ook om het persoonlijk te maken, en laat Marijn toevallig bier lekker vinden! En als developer heb je veel vrijheid in expressie, Heeft Marijn geen taken meer te verrichten voor werk? Dan is het tijd voor een biertje.
+
+## Bronnen
+- https://github.com/SjorsWijsman/click-n-drop/blob/master/week-4/click-drop.js 
+- https://exclusive-design.vasilis.nl
