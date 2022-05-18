@@ -67,6 +67,20 @@ Nonsense, hoe kunnen we web design een stap hoger trekken dan alleen functionali
 
 - Voor Marijn is dit ook interessant omdat je in een dilemma zit tussen zijn passie voor programmeren dus ook zijn gevoel om het internet accessible te maken maar ook om het persoonlijk te maken, en laat Marijn toevallig bier lekker vinden! En als developer heb je veel vrijheid in expressie, Heeft Marijn geen taken meer te verrichten voor werk? Dan is het tijd voor een biertje.
 
+## Prototype 4
+
+Prototype 4
+
+Bij de laatste test had ik ervoor gezorgd dat de meeste toetsen die van belang zijn voor Marijn aan de rechterkant geïmplementeerd zijn. Alleen de eerste stap was erg onhandig omdat je de tab toets of de trackpad ervoor moet gebruiken. Vanwege dit probleem heb ik ervoor gekozen om met de trackpad aan de slag te gaan voor prototype 4. Tijdens het testen heb ik inspiratie opgedaan bij anderen en gekeken naar bestaande projecten. Daar zag ik dat iemand op een slimme wijze een element oppakt door middel van klikken, wanneer je het verplaatst gebeurd dit ook met klikken. Hierdoor hoeft Marijn niet te klikken en slepen tegelijkertijd, zelf gaf hij aan dat hij geen moeite heeft met klikken. 
+
+**Bevindingen verbeteren van prototype:**
+
+- Toets en trackpad combinatie eruit gehaald en alleen focus voor klikken (drag and drop).
+- Vorige prototype miste add nonsense.
+    - Prototype 4 toegevoegd: Wanneer Marijn geen taken meer te verrichten heeft, dan is het tijd voor een biertje.
+- Taken toevoegen is mogelijk in prototype 4
+- Instructie interface geen goede hiërarchie, in prototype 4 eruit gehaald
+
 ## Bronnen
 - https://github.com/SjorsWijsman/click-n-drop/blob/master/week-4/click-drop.js 
 - https://exclusive-design.vasilis.nl
