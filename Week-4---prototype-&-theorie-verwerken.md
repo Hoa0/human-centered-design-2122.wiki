@@ -80,6 +80,15 @@ Bij de laatste test had ik ervoor gezorgd dat de meeste toetsen die van belang z
     - Prototype 4 toegevoegd: Wanneer Marijn geen taken meer te verrichten heeft, dan is het tijd voor een biertje.
 - Taken toevoegen is mogelijk in prototype 4
 - Instructie interface geen goede hiërarchie, in prototype 4 eruit gehaald
+- voor een week plannen
+
+Feedback Marijn:
+- Na denken over, als afspraken op de zelfde tijd stip gepland worden.
+- afspraken kunnen wijzingen of automatisch generen 
+
+Volgende iteratie mogelijkheid?
+- optie voor het aanpassen en verwijderen van taken
+- Datum meegeven
 
 ## Bronnen
 - https://github.com/SjorsWijsman/click-n-drop/blob/master/week-4/click-drop.js 
